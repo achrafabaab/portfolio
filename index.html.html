@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="ocean">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Achraf Abaab — Portfolio</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#0a2342;--card:#11305a;--tx:#eaf2ff;--mut:#9db6d9;--acc:#4db6ff;--ln:#1f4678;color-scheme:dark}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+:root[data-theme=light]{--bg:#f6f8fc;--card:#fff;--tx:#14213d;--mut:#5b6b86;--acc:#1f6feb;--ln:#e0e6f0;color-scheme:light}
+:root[data-theme=dark]{--bg:#0d1117;--card:#161b22;--tx:#e6edf3;--mut:#8b98a9;--acc:#58a6ff;--ln:#263042;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(900px 500px at 85% -5%,color-mix(in srgb,var(--acc) 24%,transparent),transparent),radial-gradient(700px 420px at -5% 35%,color-mix(in srgb,var(--acc) 13%,transparent),transparent),var(--bg);background-attachment:fixed;color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;transition:background .3s}
+nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:14px;padding:10px 5vw;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--ln)}
+nav b{font-size:18px;margin-right:auto}nav a{color:var(--mut);text-decoration:none;font-size:14px;padding:6px 14px;border-radius:99px;transition:.2s}nav a:hover{color:var(--tx);background:color-mix(in srgb,var(--acc) 15%,transparent)}nav a.on{background:var(--acc);color:var(--bg);font-weight:600}
+button{font:inherit;font-weight:600;cursor:pointer;border:1px solid var(--ln);background:color-mix(in srgb,var(--card) 80%,transparent);color:var(--tx);border-radius:99px;padding:7px 16px;transition:transform .2s,box-shadow .2s,border-color .2s}button:active{transform:scale(.96)}
+button:hover{border-color:var(--acc);transform:translateY(-2px)}button.p{background:linear-gradient(135deg,var(--acc),color-mix(in srgb,var(--acc) 55%,#8b5cf6));color:var(--bg);border-color:transparent;box-shadow:0 8px 22px color-mix(in srgb,var(--acc) 40%,transparent)}button.p:hover{box-shadow:0 12px 30px color-mix(in srgb,var(--acc) 55%,transparent)}
+.dot{width:22px;height:22px;padding:0;border-radius:50%}
+main{max-width:1000px;margin:auto;padding:0 5vw}
+section{padding:56px 0 8px}
+h2{font-size:32px;margin:0 0 26px;letter-spacing:-.5px}h2::after{content:"";display:block;width:64px;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--acc),transparent);margin-top:8px}
+.hero{display:flex;gap:36px;align-items:center;padding:clamp(22px,5vw,52px);margin-top:30px;border-radius:30px;border:1px solid var(--ln);background:linear-gradient(135deg,color-mix(in srgb,var(--card) 85%,transparent),transparent);flex-wrap:wrap}@keyframes up{from{opacity:0;transform:translateY(16px)}}main>*{animation:up .6s both}
+.av{width:170px;height:170px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--card));display:grid;place-items:center;font-size:56px;font-weight:700;color:#fff;overflow:hidden;box-shadow:0 0 0 4px var(--bg),0 0 0 7px var(--acc),0 20px 50px color-mix(in srgb,var(--acc) 35%,transparent);flex:none}
+.av img{width:100%;height:100%;object-fit:cover}
+.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.08;margin:0;letter-spacing:-1px;background:linear-gradient(90deg,var(--tx),var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}.role{color:var(--acc);font-size:20px;font-weight:600;margin:8px 0}
+.hero p{color:var(--mut);max-width:560px}.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}.row button{padding:12px 26px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
+.card{background:color-mix(in srgb,var(--card) 82%,transparent);backdrop-filter:blur(8px);border:1px solid var(--ln);border-radius:20px;padding:24px;position:relative;box-shadow:0 6px 20px rgba(0,0,0,.12);transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);border-color:var(--acc);box-shadow:0 18px 40px color-mix(in srgb,var(--acc) 25%,transparent)}
+.card h3{margin:0 0 6px;font-size:18px}.card p{margin:6px 0;color:var(--mut);font-size:15px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 10px;border-radius:99px;background:color-mix(in srgb,var(--acc) 18%,transparent);color:var(--acc);margin-bottom:8px}
+.tech{font-size:13px;color:var(--acc)}
+.tl{border-left:2px solid var(--ln);padding-left:22px;display:grid;gap:18px}
+.tl .card::before{content:"";position:absolute;left:-30px;top:26px;width:12px;height:12px;border-radius:50%;background:var(--acc)}
+.per{font-size:13px;color:var(--acc);font-weight:600}
+.chips{display:flex;gap:8px;margin-bottom:18px}.chips button.on{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+.x{position:absolute;top:8px;right:8px;padding:0 8px;color:#e5534b}
+[contenteditable]{outline:1px dashed var(--acc);outline-offset:2px;border-radius:3px;min-width:20px;display:inline-block}
+.ct a,.ct span{color:var(--tx)}.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+footer{text-align:center;color:var(--mut);padding:50px 0 30px;font-size:14px}
+#bar{display:none;position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--acc);color:#fff;padding:8px 16px;border-radius:99px;font-size:14px;z-index:9}
+.ed #bar{display:block}
+@media(max-width:700px){nav{flex-wrap:wrap;gap:10px}nav b{width:100%}}
+@media print{nav,.x,.add,.chips,#bar,.row,footer{display:none!important}body{background:#fff;color:#000}.card{break-inside:avoid;border-color:#ccc;background:#fff}.card p,.per{color:#333}}
+</style>
+</head>
+<body>
+<nav id="nav"></nav>
+<main id="app"></main>
+<div id="bar"></div>
+<input type="file" id="ph" accept="image/*" hidden>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script>
+// ====== FIREBASE : colle ici la config de ton projet (voir les étapes) ======
+const FB={apiKey:"AIzaSy...........",authDomain:"portfolio-xxxxx.firebaseapp.com",projectId:"portfolio-xxxxx",appId:"1:123456789012:web:abcdef123456"};
+// ===========================================================================
+const L=(a,b)=>({en:a,fr:b}),KEY="portfolio_achraf_v1";
+const def={name:"Achraf Abaab",role:L("Computer Scientist — Multimedia","Informaticien — Multimédia"),
+about:L("Motivated computer scientist with a degree in Multimedia. Passionate about software development, web and mobile design and new technologies. I learn fast and enjoy teamwork.","Informaticien motivé, diplômé en Multimédia. Passionné par le développement logiciel, le design web et mobile et les nouvelles technologies. J’apprends vite et j’aime le travail en équipe."),
+email:"achrafabaab1959@gmail.com",phone:"+216 28 48 20 88",loc:L("Medenine, Tunisia","Médenine, Tunisie"),li:"linkedin.com/in/achraf-abaab",photo:"",
+skills:[{g:L("Programming","Programmation"),i:L("Java, Python, C/C++, JavaScript, PHP, SQL, PL/SQL","Java, Python, C/C++, JavaScript, PHP, SQL, PL/SQL")},
+{g:L("Web development","Développement web"),i:L("HTML5, CSS3, JavaScript, Angular, Spring Boot, Symfony","HTML5, CSS3, JavaScript, Angular, Spring Boot, Symfony")},
+{g:L("Mobile","Mobile"),i:L("Android Studio, Java, Firebase, XML","Android Studio, Java, Firebase, XML")},
+{g:L("Databases","Bases de données"),i:L("MySQL, Oracle, Firebase","MySQL, Oracle, Firebase")},
+{g:L("Tools","Outils"),i:L("VS Code, NetBeans, Git, GitHub, Linux, Windows, UML, Merise, Scrum, MVC","VS Code, NetBeans, Git, GitHub, Linux, Windows, UML, Merise, Scrum, MVC")},
+{g:L("Languages","Langues"),i:L("Arabic (native), French B2, English B1, German B2 (learning)","Arabe (natif), Français B2, Anglais B1, Allemand B2 (en cours)")}],
+projects:[{t:L("MediApp — Mobile Application","MediApp — Application mobile"),d:L("Final-year project: Android app to manage medical appointments, patient records and communication.","Projet de fin d’études : application Android de gestion des rendez-vous médicaux, dossiers patients et communication."),tech:"Java, Android Studio, Firebase",type:"mobile",link:""},
+{t:L("Web Management System","Système de gestion web"),d:L("Web application to manage teachers, students, classes and subjects.","Application web de gestion des enseignants, étudiants, classes et matières."),tech:"PHP (Symfony), MySQL, HTML, CSS, JavaScript",type:"web",link:""},
+{t:L("Fitness App","Application Fitness"),d:L("Android app calculating daily nutritional needs for fitness goals.","Application Android qui calcule les besoins nutritionnels quotidiens selon les objectifs sportifs."),tech:"Java, XML",type:"mobile",link:""}],
+exp:[{r:L("IT Specialist","Spécialiste IT"),c:"Société Ben Fredj — Medenine",p:"01.2025 – 06.2026",d:L("Hardware and software maintenance, systems installation and configuration, technical support, database and information systems management, infrastructure security.","Maintenance matériel et logiciel, installation et configuration des systèmes, support technique, gestion des bases de données et des systèmes d’information, sécurité de l’infrastructure.")},
+{r:L("Final Year Project Internship","Stage de fin d’études"),c:"ISIMA — Mahdia",p:"2024",d:L("Development and maintenance of applications, debugging and testing, teamwork on IT projects.","Développement et maintenance d’applications, débogage et tests, travail d’équipe sur des projets IT.")},
+{r:L("Summer Internship","Stage d’été"),c:"Medenine",p:"06.2023 – 08.2023",d:L("Support in application development and maintenance, error handling and testing.","Soutien au développement et à la maintenance d’applications, correction d’erreurs et tests.")}],
+edu:[{r:L("Bachelor’s Degree in Computer Science — Multimedia","Licence en Informatique — Multimédia"),c:"ISIMA — Mahdia",p:"2021 – 2024"},{r:L("High School Diploma — Experimental Sciences","Baccalauréat — Sciences expérimentales"),c:"Lycée Ibn Sina, Medenine",p:"2020 – 2021"}]};
+const tpl={skills:()=>({g:L("New group","Nouveau groupe"),i:L("Item 1, Item 2","Élément 1, Élément 2")}),
+projects:()=>({t:L("New project","Nouveau projet"),d:L("Describe your project here.","Décris ton projet ici."),tech:"Tech",type:"web",link:""}),
+exp:()=>({r:L("Job title","Poste"),c:"Company",p:"2025",d:L("What you did.","Ce que tu as fait.")}),
+edu:()=>({r:L("Degree","Diplôme"),c:"School",p:"2025"})};
+const T={en:{home:"Home",about:"About",skills:"Skills",projects:"Projects",exp:"Experience",edu:"Education",contact:"Contact",all:"All",web:"Web",mobile:"Mobile",cv:"Download CV",hire:"Contact me",add:"Add",edit:"Edit",done:"Done",reset:"Reset",sure:"Sure? Click again",link:"Link (URL)",bar:"Edit mode — click any text to change it",photo:"Change photo",f:"Built by Achraf Abaab"},
+fr:{home:"Accueil",about:"À propos",skills:"Compétences",projects:"Projets",exp:"Expérience",edu:"Formation",contact:"Contact",all:"Tous",web:"Web",mobile:"Mobile",cv:"Télécharger le CV",hire:"Me contacter",add:"Ajouter",edit:"Modifier",done:"Terminer",reset:"Réinitialiser",sure:"Sûr ? Re-clique",link:"Lien (URL)",bar:"Mode édition — clique sur un texte pour le changer",photo:"Changer la photo",f:"Conçu par Achraf Abaab"}};
+let page=(location.hash||"#home").slice(1),D,lang="fr",edit=false,flt="all",arm=false,theme="ocean";
+D=JSON.parse(JSON.stringify(def));
+try{theme=localStorage.getItem(KEY+"t")||"ocean";lang=localStorage.getItem(KEY+"l")||((navigator.language||"").startsWith("en")?"en":"fr")}catch(e){}
+let db=null,auth=null,ADMIN=false,sv;
+if(!/COLLE_ICI/.test(FB.apiKey)&&window.firebase){try{firebase.initializeApp(FB);db=firebase.firestore();auth=firebase.auth()}catch(e){console.error(e)}}
+if(!D||!D.projects)D=JSON.parse(JSON.stringify(def));
+if(D.about&&/Ausbildung/.test(JSON.stringify(D.about)))D.about=JSON.parse(JSON.stringify(def.about));
+try{lang=localStorage.getItem(KEY+"l")||lang}catch(e){}
+const setBar=m=>{document.getElementById("bar").textContent=m};
+const save=()=>{if(!ADMIN||!db)return;clearTimeout(sv);setBar("…");sv=setTimeout(async()=>{try{await db.collection("portfolio").doc("main").set({data:JSON.stringify(D),t:Date.now()});setBar("✓ Enregistré")}catch(e){setBar("⚠ Erreur : "+e.message)}},500)};
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const g=p=>p.split(".").reduce((o,k)=>o&&o[k],D);
+const x=(p,loc,tag="span")=>{const v=g(p);return `<${tag} data-p="${p}"${loc?" data-l=1":""}${edit?" contenteditable":""}>${esc(loc?v[lang]:v)}</${tag}>`};
+const add=k=>edit?`<div class="row"><button class="add" data-add="${k}">+ ${T[lang].add}</button></div>`:"";
+const del=p=>edit?`<button class="x" data-del="${p}" title="Delete">✕</button>`:"";
+const sec=(id,h,b)=>`<section id="${id}"><h2>${h}</h2>${b}</section>`;
+function render(){const t=T[lang];if(!["home","projects","skills","exp","edu"].includes(page))page="home";document.documentElement.lang=lang;document.documentElement.dataset.theme=theme;document.body.classList.toggle("ed",edit);
+document.getElementById("nav").innerHTML=`<b>${esc(D.name.split(" ")[0])}.</b>`+["home","projects","skills","exp","edu"].map(k=>`<a class="lk${page==k?" on":""}" href="#${k}">${t[k]}</a>`).join("")+
+["light","dark","ocean"].map(m=>`<button class="dot" data-th="${m}" title="${m}" style="background:${{light:"#f6f8fc",dark:"#0d1117",ocean:"#0a2342"}[m]};${theme==m?"outline:2px solid var(--acc)":""}"></button>`).join("")+
+`<button data-lang>${lang=="fr"?"EN":"FR"}</button>`+(ADMIN?`<button data-edit class="${edit?"p":""}">${edit?"✓ "+t.done:"✎ "+t.edit}</button><button data-logout title="Déconnexion">⏻</button>`:"");
+const av=D.photo?`<img src="${D.photo}" alt="">`:esc(D.name.split(" ").map(w=>w[0]).join(""));
+let h=page!="home"?"":`<div class="hero"><div class="av" ${edit?'data-photo style="cursor:pointer" title="'+t.photo+'"':""}>${av}</div><div><h1>${x("name")}</h1><div class="role">${x("role",1)}</div><p>${x("about",1)}</p>
+<div class="row"><button class="p" data-print>⬇ ${t.cv}</button><button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">✉ ${t.hire}</button></div></div></div>`;
+const pr=D.projects.map((p,i)=>({p,i})).filter(o=>flt=="all"||o.p.type==flt);
+if(page=="home")h+=`<div class="grid" style="margin-top:30px">`+["projects","skills","exp","edu"].map(k=>`<a class="card" style="text-decoration:none;color:inherit" href="#${k}"><h3>${t[k]} →</h3></a>`).join("")+`</div>`;
+if(page=="projects")h+=sec("projects",t.projects,`<div class="chips">${["all","web","mobile"].map(k=>`<button data-f="${k}" class="${flt==k?"on":""}">${t[k]}</button>`).join("")}</div><div class="grid">`+
+pr.map(({p,i})=>`<div class="card">${del("projects."+i)}<span class="tag" ${edit?`data-type="${i}" style="cursor:pointer"`:""}>${p.type=="web"?"🌐 Web":"📱 Mobile"}</span><h3>${x("projects."+i+".t",1)}</h3><p>${x("projects."+i+".d",1)}</p><div class="tech">${x("projects."+i+".tech")}</div>`+
+(edit?`<p>${t.link}: ${x("projects."+i+".link")}</p>`:p.link?`<p><a style="color:var(--acc)" href="${esc(p.link)}" target="_blank" rel="noopener">↗ Demo</a></p>`:"")+`</div>`).join("")+`</div>`+add("projects"));
+if(page=="skills")h+=sec("skills",t.skills,`<div class="grid">`+D.skills.map((s,i)=>`<div class="card">${del("skills."+i)}<h3>${x("skills."+i+".g",1)}</h3><p>${x("skills."+i+".i",1)}</p></div>`).join("")+`</div>`+add("skills"));
+if(page=="exp")h+=sec("exp",t.exp,`<div class="tl">`+D.exp.map((e,i)=>`<div class="card">${del("exp."+i)}<div class="per">${x("exp."+i+".p")}</div><h3>${x("exp."+i+".r",1)} · ${x("exp."+i+".c")}</h3><p>${x("exp."+i+".d",1)}</p></div>`).join("")+`</div>`+add("exp"));
+if(page=="edu")h+=sec("edu",t.edu,`<div class="tl">`+D.edu.map((e,i)=>`<div class="card">${del("edu."+i)}<div class="per">${x("edu."+i+".p")}</div><h3>${x("edu."+i+".r",1)}</h3><p>${x("edu."+i+".c")}</p></div>`).join("")+`</div>`+add("edu"));
+h+=sec("contact",t.contact,`<div class="ct"><div class="card">✉ ${edit?x("email"):`<a href="mailto:${esc(D.email)}">${esc(D.email)}</a>`}</div><div class="card">☎ ${x("phone")}</div><div class="card">📍 ${x("loc",1)}</div><div class="card">in ${x("li")}</div></div>`);
+h+=`<footer>${t.f} · ${new Date().getFullYear()}${!ADMIN&&db?` · <button data-login style="border:0;background:none;padding:0;font-size:12px;opacity:.35;color:inherit">Admin</button>`:""}${edit?` · <button data-reset>${arm?t.sure:t.reset}</button>`:""}</footer>`;
+document.getElementById("app").innerHTML=h;document.getElementById("bar").textContent=t.bar}
+document.addEventListener("focusout",e=>{const el=e.target.closest&&e.target.closest("[data-p]");if(!el||!edit)return;const k=el.dataset.p.split("."),last=k.pop();let o=D;k.forEach(a=>o=o[a]);const v=el.textContent.trim();if(el.dataset.l)o[last][lang]=v;else o[last]=v;save()});
+document.addEventListener("click",e=>{const d=e.target.closest("button,[data-type],[data-photo]");if(!d)return;const s=d.dataset;
+if(s.th){theme=s.th;try{localStorage.setItem(KEY+"t",theme)}catch(_){}}
+else if("lang"in s){lang=lang=="fr"?"en":"fr";try{localStorage.setItem(KEY+"l",lang)}catch(_){}}
+else if("edit"in s)edit=!edit;
+else if("logout"in s){auth&&auth.signOut();return}
+else if("login"in s){openLogin();return}
+else if(s.f)flt=s.f;
+else if("print"in s){window.print();return}
+else if(s.add){D[s.add].push(tpl[s.add]());save()}
+else if(s.del){const k=s.del.split(".");D[k[0]].splice(+k[1],1);save()}
+else if(s.type!==undefined){const p=D.projects[+s.type];p.type=p.type=="web"?"mobile":"web";save()}
+else if("photo"in s){document.getElementById("ph").click();return}
+else if("reset"in s){if(!arm){arm=true;render();return}arm=false;D=JSON.parse(JSON.stringify(def));save()}
+else return;render()});
+document.getElementById("ph").addEventListener("change",e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{const i=new Image();i.onload=()=>{const c=document.createElement("canvas"),m=320,k=Math.min(1,m/Math.max(i.width,i.height));c.width=i.width*k;c.height=i.height*k;c.getContext("2d").drawImage(i,0,0,c.width,c.height);D.photo=c.toDataURL("image/jpeg",.8);save();render()};i.src=r.result};r.readAsDataURL(f)});
+addEventListener("hashchange",()=>{page=location.hash.slice(1);render();scrollTo(0,0)});
+function openLogin(){const o=document.createElement("div");o.style.cssText="position:fixed;inset:0;background:rgba(0,0,0,.6);display:grid;place-items:center;z-index:50";
+const st="padding:10px;border-radius:10px;border:1px solid var(--ln);background:var(--bg);color:var(--tx);font:inherit;width:100%";
+o.innerHTML=`<div class="card" style="width:min(340px,90vw);display:grid;gap:10px"><h3>Admin</h3><input id="le" type="email" placeholder="Email" style="${st}"><input id="lp" type="password" placeholder="Mot de passe" style="${st}"><div id="lm" style="color:#e5534b;font-size:13px"></div><div class="row" style="margin:0"><button class="p" id="lg">Connexion</button><button id="lc">Annuler</button></div></div>`;
+document.body.appendChild(o);const q=id=>o.querySelector("#"+id);q("le").focus();
+const go=()=>auth.signInWithEmailAndPassword(q("le").value.trim(),q("lp").value).then(()=>o.remove()).catch(()=>{q("lm").textContent="Email ou mot de passe incorrect"});
+q("lg").onclick=go;q("lc").onclick=()=>o.remove();q("lp").addEventListener("keydown",e=>{if(e.key==="Enter")go()})}
+if(auth)auth.onAuthStateChanged(u=>{ADMIN=!!u;if(!ADMIN)edit=false;render()});
+if(db)db.collection("portfolio").doc("main").onSnapshot(sn=>{if(!sn.exists||(ADMIN&&edit))return;try{D=JSON.parse(sn.data().data);render()}catch(e){}},e=>console.warn(e));
+render();
+</script>
+</body>
+</html>
